@@ -3,7 +3,7 @@
 Go to the `conda` [website](https://docs.conda.io/projects/conda/en/stable/#install-svg-version-1-1-width-1-0em-height-1-0em-class-sd-octicon-sd-octicon-download-sd-text-primary-viewbox-0-0-16-16-aria-hidden-true-path-fill-rule-evenodd-d-m7-47-10-78a-75-75-0-001-06-0l3-75-3-75a-75-75-0-00-1-06-1-06l8-75-8-44v1-75a-75-75-0-00-1-5-0v6-69l4-78-5-97a-75-75-0-00-1-06-1-06l3-75-3-75zm3-75-13a-75-75-0-000-1-5h8-5a-75-75-0-000-1-5h-8-5z-path-svg), and download the Miniconda installer for windows:
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/608376c4-4d57-4df8-82f3-c0958547280e" width="80%"/>
+<img src="https://github.com/user-attachments/assets/366bbd02-b101-4d0c-8a12-d648cc39946e" width="40%"/>
 </p>
 
 To install:
@@ -11,7 +11,7 @@ To install:
 1. Go to your Downloads folder and double-click on the downloaded `.exe` file.
 2. Follow the instructions on the screen. If you are unsure about any setting, accept the defaults. You can change them later.
 
-3. When the installation finishes, from the Start menu, search and open Anaconda Prompt. You should see (base) in the command line prompt. This tells you that you’re in your `base` `conda` environment, which is a "skeleton" environment. Nothing much there. It should look something like this (with your username instead of `jmneme`):
+3. When the installation finishes, from the Start menu, search and open Anaconda Prompt. You should see something like the following image (it will say your username and path instead of `C:\Users\jmneme`), but you should have `(base)` at the beginning. This tells you that you’re in your `base` `conda` environment, which is a "skeleton" environment.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f4d1f39e-932e-457d-a95d-401bfb7e17ed" width="80%"/>
@@ -25,11 +25,7 @@ To install:
 
 # Download and create the python environment
 
-1. Download the `ksa206.yml` file:
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/ea902ba0-7c4a-4d28-8dc3-aae51b70d604" width="80%"/>
-</p>
+1. Download the `ksa206.yml` file from the `envs/windows` folder in this repository.
 
 2. In the Anaconda Prompt navigate to your downloads folder:
 
@@ -51,10 +47,10 @@ If prompted with proceed, type `y` for yes. This step might take a while.
 
 # Download and set up VSCode
 
-The last thing we need is an editor from which to work on. There are many available, but we will use for this course VSCode. From the VSCode [website](), download the installer for Windows:
+The last thing we need is an editor from which to work on. There are many available, but we will use for this course VSCode. From the VSCode [website](https://code.visualstudio.com/), download the installer for Windows:
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/2e12a09d-ca80-42aa-b684-6cf81aebb058" width="80%"/>
+<img src="https://github.com/user-attachments/assets/a2b85fd7-3444-4feb-b335-d69d826be354" width="80%"/>
 </p>
 
 To install:
